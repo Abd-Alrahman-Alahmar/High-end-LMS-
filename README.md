@@ -8,6 +8,5 @@
 - **Payments:** Polar
 - **AI:** OpenAI
 - **Storage/CDN:** ImageKit
-- **AI Development:** Claude
 - **Monitoring:** Sentry
 
